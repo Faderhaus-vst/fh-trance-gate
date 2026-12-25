@@ -210,7 +210,7 @@ int main()
         auto x = sine (1000.0, 4.0, sr, juce::Decibels::decibelsToGain (-18.0f));
         run (dsp, x, {}, 0.0, 120.0, false);
         const float gain = rmsDb (x, 0, -1) + 21.0103f;
-        r.check (gain < 0.0f && gain > -4.0f, "Standardwerte: Pegel " + fmt (gain, 1) + " dB (kHs -5,5 dB)");
+        r.check (gain < 0.0f && gain > -4.0f, "Standardwerte: Pegel " + fmt (gain, 1) + " dB (Referenz -5,5 dB)");
     }
 
     // Kurvenform: Attack 10 ms / Release 10 ms; bei 0 linear, sonst Exponentialkurve mit endlicher Steigung
